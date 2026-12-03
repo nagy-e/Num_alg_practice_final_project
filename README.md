@@ -66,7 +66,7 @@ Newton-Raphson Method:
 
 Linear RLC:
 The current in the function of time for both Euler and RK4 methods to see the simulation error. The Euler method fails after a couple of second.
-The amplitude in the function of frequency to determine the resonance frequency.
+The amplitude in the function of frequency to determine the resonance frequency (the result is slightly different from the theoretical resonance frequency (1/sqrt(LC)) due to the error of the used methods).
 
 Non-linear RLC:
 the charge and the current in the function of time to see the chaituc behaviour. It is truly chaotic in the first couple of second. After a time, the system is stabilized and shows an interesting periodic changing.
